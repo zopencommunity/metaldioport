@@ -1,7 +1,7 @@
 # Update bump details accordingly. Use bump check to confirm.
-# bump: metaldio-version /METALDIO_VERSION="(.*)"/ https://github.com/MikeFultonDev/metaldio.git|semver:*
-# METALDIO_VERSION="0.1.3" # Specify a stable release
-# export ZOPEN_STABLE_TAG="v${METALDIO_VERSION}"
+# bump: metaldio-version /METALDIO_VERSION="(.*)"/ https://github.com/zopencommunity/metaldio.git|semver:*
+METALDIO_VERSION="0.1.5" # Specify a stable release
+export ZOPEN_STABLE_TAG="v${METALDIO_VERSION}"
 
 ###
 ### Build control file for the metaldio port
@@ -72,7 +72,7 @@ zopen_get_version()
 {
   # Modify to echo the version of your tool/library
   # Rather than hardcoding the version, obtain the version by running the tool/library
-  echo "1.0.0"
+  echo $METALDIO_VERSION
 }
 
 
